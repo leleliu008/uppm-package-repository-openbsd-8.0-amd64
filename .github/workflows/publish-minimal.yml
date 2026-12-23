@@ -110,6 +110,7 @@ jobs:
       - run: git config --global user.name  leleliu008
       - run: git config --global user.email leleliu008@gmail.com
 
+      - run: git pull --rebase=true
       - run: git add formula
       - run: git commit -m 'publish new version ${{ steps.tagname.outputs.TAGNAME }}'
       - run: git push origin master
