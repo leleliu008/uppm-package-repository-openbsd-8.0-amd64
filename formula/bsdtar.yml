@@ -1,0 +1,5 @@
+summary: BSD tar
+webpage: https://www.libarchive.org/
+version: 3.8.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/bsdtar-3.8.11-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 35202c559137f00971997be34edf66fed4b69f8f098319e64a51cb4de238505d

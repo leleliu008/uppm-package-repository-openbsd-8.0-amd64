@@ -1,0 +1,5 @@
+summary: A popular data compression program developed by GNU
+webpage: https://www.gnu.org/software/gzip
+version: 1.15
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/gzip-1.15-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 3041aa7b7a3eb5589e77a879e9157ccc7ea463db2e7c27bc78d93f1c4e180bd0

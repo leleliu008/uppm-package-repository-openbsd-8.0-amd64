@@ -1,0 +1,5 @@
+summary: base64 encoder and decoder
+webpage: https://github.com/leleliu008/C-examples
+version: 2026.12.23
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/base64-2026.12.23-openbsd-8.0-amd64.release.tar.xz
+bin-sha: f6d8ad2eb2ec6e11cfeec319ff4d7de0dd80ab6a008a5a26fa4303f10657ff4b

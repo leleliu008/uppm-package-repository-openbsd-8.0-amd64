@@ -1,0 +1,5 @@
+summary: A command-line interface that brings github.com functionality to your terminal
+webpage: https://github.com/cli/cli
+version: 2.108.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/gh-2.108.0-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 516c3ade7b8007a071a4aadb659c7c3e473e6d104f14d2d1ca751bb2cd36b87d

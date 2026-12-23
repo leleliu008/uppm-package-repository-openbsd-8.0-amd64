@@ -1,0 +1,5 @@
+summary: Yet another assembler, a complete reimplementation of NASM
+webpage: https://github.com/yasm/yasm
+version: 2026.12.23
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/yasm-2026.12.23-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 4a97b89382b067711490263f5f584bbedbea9af994148417971efb5ff587dedb

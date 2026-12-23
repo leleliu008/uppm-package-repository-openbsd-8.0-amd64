@@ -1,0 +1,5 @@
+summary: GNU version of the tar archiving utility
+webpage: https://www.gnu.org/software/tar
+version: 1.35
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/gtar-1.35-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 71722c5ebbff475aa7bb2f4753a652325843e11a9bd8fca8b4d6736a72ad6524

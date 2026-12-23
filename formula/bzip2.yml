@@ -1,0 +1,5 @@
+summary: Burrows–Wheeler-based data compression utilities with high compression ratio
+webpage: https://sourceware.org/bzip2
+version: 1.0.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/bzip2-1.0.8-openbsd-8.0-amd64.release.tar.xz
+bin-sha: f551a84534844afd47100df286e72a487fd2557ff64ba9b1e7cac2c708ab46aa
