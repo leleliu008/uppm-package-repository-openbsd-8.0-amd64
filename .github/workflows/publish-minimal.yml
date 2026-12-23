@@ -7,8 +7,7 @@ on:
   workflow_dispatch:
 
   schedule:
-    # every monday UTC 00:00
-    - cron: '0 0 * * 1'
+    - cron: '0 0 * * 5'
 
 jobs:
 
@@ -16,15 +15,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pkg: [bash, base16, base64, bat, bsdtar, bc, bison, bmake, bzip2, b3sum, cmake, coreutils, curl, d2, darkhttpd, diffutils, dos2unix, doxygen, ed, elftool, file, figlet, flex, flock, findutils, fzf, gawk, getopt, gettext-tools, gh, gindent, git, glow, gm4, gmake, go-md2man, golang, gperf, grep, gsed, gtar, gzip, jq, lolcat, lzip, lz4, nasm, ninja, openssl, orcc, patchelf, patch, pkg-config, pkgconf, potrace, re2c, rsync, sassc, scdoc, swig, sqlite3, sysinfo, t1utils, tic, tree, trietool, uctags, unzip, uppm, xmlutils, xsltproc, xxd, xz, yasm, yq, zip, zstd, zoxide]
+        pkg: [bash, base16, base64, bsdtar, bc, bison, bzip2, cmake, coreutils, curl, d2, darkhttpd, diffutils, dos2unix, ed, elftool, file, figlet, flex, flock, findutils, fzf, gawk, getopt, gettext-tools, gh, gindent, git, glow, gm4, gmake, go-md2man, golang, gperf, grep, gsed, gtar, gzip, jq, lolcat, lzip, lz4, nasm, ninja, openssl, orcc, patchelf, patch, pkg-config, pkgconf, potrace, re2c, rsync, sassc, scdoc, swig, sqlite3, sysinfo, t1utils, tic, tree, trietool, uctags, unzip, uppm, xmlutils, xsltproc, xxd, xz, yasm, yq, zip, zstd, zoxide, b3sum, bat]
 
     runs-on: ubuntu-latest
 
     steps:
-      - run: curl -LO https://raw.githubusercontent.com/leleliu008/ppkg/master/ppkg
+      - run: curl --fail -LO https://raw.githubusercontent.com/leleliu008/ppkg/master/ppkg
       - run: chmod a+x ppkg
-
-      - run: curl -LO https://curl.se/ca/cacert.pem
 
       - uses: cross-platform-actions/action@master
         with:
@@ -33,11 +30,9 @@ jobs:
           shell: bash
           run: |
             run() {
-              printf "\033[0;35m==>\033[0m \033[0;32m%b\n\033[0m" "$*"
-              eval "$@"
+                printf '%b\n' "\033[0;35m==>\033[0m \033[0;32m$*\033[0m" >&2
+                "$@"
             }
-
-            run export SSL_CERT_FILE="$PWD/cacert.pem"
 
             run ./ppkg setup --syspm
             run ./ppkg update
