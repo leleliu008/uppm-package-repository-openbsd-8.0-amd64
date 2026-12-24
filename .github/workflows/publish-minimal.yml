@@ -86,8 +86,6 @@ jobs:
 
       - run: ls
 
-      - run: mv *.yml formula/
-
       - name: create notes.md
         run: |
           cat > notes.md <<EOF
@@ -103,14 +101,17 @@ jobs:
           TAGNAME="$(date +%Y.%m.%d)"
           printf 'TAGNAME=%s\n' "$TAGNAME" >> "$GITHUB_OUTPUT"
 
-      - run: sed -i 's|@TAGNAME@|${{ steps.tagname.outputs.TAGNAME }}|' formula/*.yml
-
       - run: gh release create ${{ steps.tagname.outputs.TAGNAME }} *.tar.xz --title ${{ steps.tagname.outputs.TAGNAME }} --notes-file notes.md
+
+      - run: sed -i 's|@TAGNAME@|${{ steps.tagname.outputs.TAGNAME }}|' *.yml
 
       - run: git config --global user.name  leleliu008
       - run: git config --global user.email leleliu008@gmail.com
 
       - run: git pull --rebase=true
+
+      - run: mv *.yml formula/
+
       - run: git add formula
       - run: git commit -m 'publish new version ${{ steps.tagname.outputs.TAGNAME }}'
       - run: git push origin master
