@@ -1,5 +1,5 @@
 summary: A command-line utility to print your currently running system information
 webpage: https://github.com/leleliu008/sysinfo
-version: 2026.12.23
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/sysinfo-2026.12.23-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 11d7b888e2799522c5b8b073420043ec955cf0e272789d8709556c0723bd0be9
+version: 2026.12.25
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/sysinfo-2026.12.25-openbsd-8.0-amd64.release.tar.xz
+bin-sha: d9c0a0c274f800689b3c46c2570b9682c5e0bfadac24d48cbfd8953d537dc8e3

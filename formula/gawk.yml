@@ -1,5 +1,5 @@
 summary: GNU awk utility
 webpage: https://www.gnu.org/software/gawk
 version: 5.4.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/gawk-5.4.2-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 6351b89264f5a7429528b295e0608666696120c6809b010bb138b9f0a314797c
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/gawk-5.4.2-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 6c285ca6251cb4658e7b2ff0c1b897e8e137950e6ec7b5797edf5cd03b2d7a56

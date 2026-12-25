@@ -1,5 +1,5 @@
 summary: base16 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.12.23
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/base16-2026.12.23-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 56bc6c29828a53b197c13b6529a503c0a8227ef73a9facdc849f1d3d2cd716c8
+version: 2026.12.25
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/base16-2026.12.25-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 5632a9df2100d2f03cd3e3eb1fd13ef161f27aed841b53a8076dd33e1d962597

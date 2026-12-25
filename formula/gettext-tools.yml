@@ -1,5 +1,5 @@
 summary: GNU internationalization (i18n) and localization (l10n) library
 webpage: https://www.gnu.org/software/gettext
 version: 1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/gettext-tools-1.0-openbsd-8.0-amd64.release.tar.xz
-bin-sha: dc350f393f786eab42162bd56d06bfad4975e238365908d6c60df841640fbf77
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/gettext-tools-1.0-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 7432fe1e7bce3d61eabd44f058ada56b26a3c10cb528ed787cde326674dcf154

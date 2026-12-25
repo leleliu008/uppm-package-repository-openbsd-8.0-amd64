@@ -1,5 +1,5 @@
 summary: Open source programming language to build simple/reliable/efficient software
 webpage: https://go.dev/
 version: 1.23.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.23/golang-1.23.7-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 60de6a0a442ce43a0f8cc398781ddf64f8cad771d60962fe1e6d9a3c85a463a8
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/golang-1.23.7-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 46183e867081f891d237496779f795b5c232449a0e26fa40cf7443e589dca162
