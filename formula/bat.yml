@@ -1,5 +1,5 @@
 summary: Clone of cat(1) with syntax highlighting and Git integration
 webpage: https://github.com/sharkdp/bat
 version: 0.27.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/bat-0.27.0-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 67080fb599143da1b761adf256858bf9144e325b2084789d5c95d9ea34c8288c
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2027.01.01/bat-0.27.0-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 0721c8a66cf97f610863effa9729b3176eebf7a11313df93c8352728c103fc2c

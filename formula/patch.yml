@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
-webpage: https://savannah.gnu.org/projects/patch
-version: 2.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/patch-2.8-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 62c95fd4747854be8c81c0aba56dabbaebe1b6dfe9ff0e48f4a83e3f1a6ab048
+webpage: https://www.gnu.org/software/patch
+version: 2.8.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2027.01.01/patch-2.8.1-openbsd-8.0-amd64.release.tar.xz
+bin-sha: e4da8332f32884dcfbdb9153eb5c0d9eeabfc1b1d676ee448f4b89d3d2b9f67b

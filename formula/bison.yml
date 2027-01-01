@@ -1,5 +1,5 @@
 summary: Yacc-compatible Parser generator
 webpage: https://www.gnu.org/software/bison
 version: 3.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/bison-3.8.2-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 6bc2924042daa077d5be3f3b1cb46936358193b8d7dff2722d72c50c505641de
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2027.01.01/bison-3.8.2-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 0303cc8ac27bd65a0d3ab4fc64bb2279ec942c8b80dfbc6e041ceb7bb498089d

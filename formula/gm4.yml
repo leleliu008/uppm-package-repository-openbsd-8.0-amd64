@@ -1,5 +1,5 @@
 summary: Macro processing language
 webpage: https://www.gnu.org/software/m4
 version: 1.4.21
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/gm4-1.4.21-openbsd-8.0-amd64.release.tar.xz
-bin-sha: de683e385fc1f30f61a145656c1c4508551ab114ae4cec55a9ac93c12f1e8044
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2027.01.01/gm4-1.4.21-openbsd-8.0-amd64.release.tar.xz
+bin-sha: c51f3cac89c2929b953d2877f53be70d9f4e3790c2f3d0b6d292a21a661803fb

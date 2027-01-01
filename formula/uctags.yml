@@ -1,5 +1,5 @@
 summary: Maintained ctags implementation
 webpage: https://ctags.io/
-version: 2026.12.25
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/uctags-2026.12.25-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 1e60d09576bdbc5c3e110930235ed74d3dec0b83dd9d55f33bd784e32e894c2f
+version: 2027.01.01
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2027.01.01/uctags-2027.01.01-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 018ab6d6b431d298efaef625039d3abb558193d6c81e2976fe95aac11802922b

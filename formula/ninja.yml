@@ -1,5 +1,5 @@
 summary: A small build system with a focus on speed
 webpage: https://ninja-build.org/
 version: 1.13.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2026.12.25/ninja-1.13.2-openbsd-8.0-amd64.release.tar.xz
-bin-sha: 3de22c5103f1b5a384c8d8701680dafcf0dea161515e10a8c5730439f8308490
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-8.0-amd64/releases/download/2027.01.01/ninja-1.13.2-openbsd-8.0-amd64.release.tar.xz
+bin-sha: 117144cac9ce1d70f618bd1dcb3d99124f4dc212e69e9001b5eaed7584ad1d43
